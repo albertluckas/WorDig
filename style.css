@@ -3,10 +3,15 @@ body{
     margin: 0;
 }
 
-#c0{
+canvas{
     border:0;
     padding: 0;
     margin: 0;
     width: 100vmin;
     height:100vmin;
+}
+
+#c0{
+    position: absolute;
+  z-index: 2;
 }
