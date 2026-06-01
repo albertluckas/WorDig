@@ -225,9 +225,25 @@ function makeResultsString() {
         i += 16//4 pixels later( each pixel is RGBA=4)
     }
     let percentDug = Math.floor(100 - 100 * sumAlpha / i * 16)//approx. average 
-    console.log(percentDug)
+    console.log(percentDug);
+    results = `WorDig #000 (randomized)  in ${clicks + guesses.length} actions, ${percentDug}% dug
+${history.join(`
+`)}
+${window.location.href}`
 
-    return `<p>WorDig #000  in ${clicks} digs and ${guesses.length} guesses, ${percentDug}% dug</p><p>${history.join("<br>")}</p><a href="${window.location.href}">${window.location.href}</a><br>`
+
+    return `<p>WorDig #000 (randomized)  in ${clicks + guesses.length} actions, ${percentDug}% dug</p>
+    <p>${history.join("<br>")}</p>
+    <p><a href="${window.location.href}">${window.location.href}</a></p>
+    <div id="buttonRow"><button  type="button" id="copyButton" onclick="copy()">Copy results</button><button  type="button"  onclick="window.location.reload()"> Play again</button></div?`
+}
+
+async function copy() {
+    const clipboardItem = new ClipboardItem({ ["text/plain"]: results });
+    const button=document.getElementById("copyButton");
+    button.innerHTML="..."
+    await navigator.clipboard.write([clipboardItem]);
+    button.innerHTML="Copied!"
 }
 //keyboard input
 document.addEventListener("keydown", e => {
@@ -240,9 +256,10 @@ document.addEventListener("keydown", e => {
         clearGuess()
     }
     if (e.key == "Enter") {
+        e.preventDefault()
         makeGuess()
     }
-    if(e.key==" "){
+    if (e.key == " ") {
         return;
     }
     if (e.key.length == 1 && !e.repeat)
@@ -276,7 +293,7 @@ function dialog(e) {
         old.remove();
     }
     const dialog = document.createElement("dialog");
-    dialog.innerHTML = `${e}<button onclick="window.location.reload()"> Play Again?</button>`;
+    dialog.innerHTML = e;
     dialog.classList += " dialog";
     dialog.closedBy = "none"
     document.body.appendChild(dialog);

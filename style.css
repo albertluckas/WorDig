@@ -47,7 +47,7 @@ canvas {
     justify-content: space-around;
 }
 
-.kbdRow>button {
+button {
     flex-grow: 1;
     border-width: 0;
     border-radius: 0.2em;
@@ -56,17 +56,20 @@ canvas {
     font: inherit;
     background-color: lightcoral;
 }
-.kbdRow>button:hover {
-    flex-grow: 1;
-    border-width: 0;
-    border-radius: 0.2em;
-    margin: 0.1em;
-    padding: 0.2em;
-    font: inherit;
+button:hover {
     background-color: tomato;
 }
 .nonCanvas {
     flex-grow: 1;
     display: flex;
     flex-direction: column;
+}
+
+#buttonRow{
+    display: flex;
+  justify-content: space-around;
+  justify-items: center;
+}
+#buttonRow>button{
+    flex-basis: 0;
 }
