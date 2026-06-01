@@ -1,21 +1,82 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script src="words.js" defer></script>
     <script src="script.js" defer></script>
-    <link rel="stylesheet" href="style.css"></style>
+    <link rel="stylesheet" href="style.css">
+    </style>
     <title>Document</title>
 </head>
+
 <body>
-    <canvas id="c0" width="500px" height="500px" >
+    <canvas id="c0" width="500px" height="500px" style="    position: absolute;
+    z-index: 2;">
 
     </canvas>
-    
+
     <canvas id="c2" width="500px" height="500px">
-        </canvas>
-        <button onclick="makeGuess()">Submit</button>
-        <input type="text" id="guessBox">
+    </canvas>
+    <div class="nonCanvas">
+        <p id="guessPreview">
+
+        </p>
+        <p id="guessesDisplay">
+            Incorrect guesses:
+        </p>
+        <p id="answers">
+                <span>Words:</span>
+                <span id="ans0"> ????? </span>
+                <span id="ans1"> ???? </span>
+                <span id="ans2"> ??? </span>
+                <span id="ans3"> ??? </span>
+        </p>
+        <div class="kbd">
+            <div class="kbdRow">
+                <button onclick='enterChar("Q")'>Q</button>
+                <button onclick='enterChar("W")'>W</button>
+                <button onclick='enterChar("E")'>E</button>
+                <button onclick='enterChar("R")'>R</button>
+                <button onclick='enterChar("T")'>T</button>
+                <button onclick='enterChar("Y")'>Y</button>
+                <button onclick='enterChar("U")'>U</button>
+                <button onclick='enterChar("I")'>I</button>
+                <button onclick='enterChar("O")'>O</button>
+                <button onclick='enterChar("P")'>P</button>
+            </div>
+
+            <div class="kbdRow">
+                <button onclick="">rsvd</button>
+                <button onclick='enterChar("A")'>A</button>
+                <button onclick='enterChar("S")'>S</button>
+                <button onclick='enterChar("D")'>D</button>
+                <button onclick='enterChar("F")'>F</button>
+                <button onclick='enterChar("G")'>G</button>
+                <button onclick='enterChar("H")'>H</button>
+                <button onclick='enterChar("J")'>J</button>
+                <button onclick='enterChar("K")'>K</button>
+                <button onclick='enterChar("L")'>L</button>
+                <button onclick="bkspcGuess()">Del</button>
+            </div>
+
+            <div class="kbdRow">
+                <button onclick='clearGuess()'>Clear</button>
+                <button onclick='enterChar("Z")'>Z</button>
+                <button onclick='enterChar("X")'>X</button>
+                <button onclick='enterChar("C")'>C</button>
+                <button onclick='enterChar("V")'>V</button>
+                <button onclick='enterChar("B")'>B</button>
+                <button onclick='enterChar("N")'>N</button>
+                <button onclick='enterChar("M")'>M</button>
+
+                <button onclick='makeGuess()'>Guess</button>
+
+            </div>
+        </div>
+    </div>
+
 </body>
+
 </html>
