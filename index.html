@@ -4,17 +4,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="words.js" defer></script>
     <script src="script.js" defer></script>
     <link rel="stylesheet" href="style.css">
     </style>
-    <title>Document</title>
+    <title>Wordig</title>
 </head>
 
 <body>
     <canvas id="c0" width="500px" height="500px" style="    position: absolute;
     z-index: 2;">
-
     </canvas>
 
     <canvas id="c2" width="500px" height="500px">
@@ -28,10 +26,10 @@
         </p>
         <p id="answers">
                 <span>Words:</span>
-                <span id="ans0"> ????? </span>
-                <span id="ans1"> ???? </span>
-                <span id="ans2"> ??? </span>
-                <span id="ans3"> ??? </span>
+                <span id="ans0">  </span>
+                <span id="ans1">  </span>
+                <span id="ans2">  </span>
+                <span id="ans3">  </span>
         </p>
         <div class="kbd">
             <div class="kbdRow">
@@ -48,7 +46,7 @@
             </div>
 
             <div class="kbdRow">
-                <button onclick="">rsvd</button>
+                <button id="helpOrShowButton" onclick="welcomeDiaog()">Help</button>
                 <button onclick='enterChar("A")'>A</button>
                 <button onclick='enterChar("S")'>S</button>
                 <button onclick='enterChar("D")'>D</button>
@@ -71,7 +69,7 @@
                 <button onclick='enterChar("N")'>N</button>
                 <button onclick='enterChar("M")'>M</button>
 
-                <button onclick='makeGuess()'>Guess</button>
+                <button onclick='submitGuess()'>Guess</button>
 
             </div>
         </div>
