@@ -57,7 +57,8 @@ if (!(getCookie("displayWelcome") == "no")) {
 function getTodaysNumber() {
     let now = Date.now()
     let initialTime = 1782141463958
-    return Math.floor((now - initialTime) / 86400000)
+    let out =Math.floor((now - initialTime) / 86400000)
+    return out%puzzles.length
 }
 function makeSrand(string) {
     let seed = cyrb128(string);
