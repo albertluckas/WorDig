@@ -485,7 +485,40 @@ function cyrb128(str) {
 // Cheat if you want, but you could already do that by using a second device or clearing cookies
 
 const puzzles = [
-
+    { "name": "Dishes", "words": ["mug", "cup", "plate", "bowl"] },
+    { "name": "Precipitation", "words": ["hail", "rain", "snow", "sleet"] },
+    { "name": "Gardening", "words": ["seed", "hoe", " soil", "water"] },
+    { "name": "Farm animals", "words": ["sow", "oxen", "bull", "sheep"] },
+    { "name": "Crops", "words": ["rye", "corn", "oats", "wheat"] },
+    { "name": "Money", "words": ["coin", "bill", "spend", "save"] },
+    { "name": "Flag day", "words": ["red", "white", "blue", "usa"] },
+    { "name": "Parts of a tree", "words": ["root", "bark", "leaf", "bud"] },
+    { "name": "Tools", "words": ["axe", "saw", "drill", "level"] },
+    { "name": "Colors", "words": ["red", "blue", "green", "gray"] },
+    { "name": "Bags", "words": ["tote", "purse", "back", "pack"] },
+    { "name": "Fishing", "words": ["jig", "line", "bait", "hook"] },
+    { "name": "Sick day", "words": ["ill", "rest", "soup", "fever"] },
+    { "name": "Types of bread", "words": ["oat", "rye", "wheat", "white"] },
+    { "name": "Coins", "words": ["dime", "cent", "nickel", "penny"] },
+    { "name": "Parts of a foot", "words": ["nail", "heel", "toe", "ball"] },
+    { "name": "Body parts", "words": ["arm", "toe", "head", "ankle"] },
+    { "name": "Pets", "words": ["dog", "cat", "bird", "fish"] },
+    { "name": "Race day", "words": ["track", "car", "fast", "win"] },
+    { "name": "Head coverings", "words": ["cap", "hat", "scarf", "visor"] },
+    { "name": "Puzzles", "words": ["jig", "saw", "cross", "word"] },
+    { "name": "Musical instruments", "words": ["drum", "piano", " uke", "sax"] },
+    { "name": "BBQ", "words": ["grill", "hot", "dog", "burger"] },
+    { "name": "Directions", "words": ["up", "down", "left", "right"] },
+    { "name": "Drinks", "words": ["water", "pop", "milk", "juice"] },
+    { "name": "Numbers", "words": ["one", "two", "three", "four"] },
+    { "name": "Numbers", "words": ["five", "six", "nine", "ten"] },
+    { "name": "Farm animals", "words": ["pig", "hen", "cow ", "lamb"] },
+    { "name": "Insects", "words": ["fly", "gnat", "bee", "ant"] },
+    { "name": "Balls", "words": ["ping", "pong", "base ", "foot"] },
+    { "name": "Deserts", "words": ["cake", "pie", "ice", "cream"] },
+    { "name": "Writing supplies", "words": ["pen", "paper", "ream", "pencil"] },
+    { "name": "Circus", "words": ["big", "top", "side", "show"] },
+    { "name": "Trees", "words": ["oak", "ash", "pine", "maple"] }
 ]
 //https://www.w3schools.com/js/js_cookies.asp
 function setCookie(cname, cvalue, exdays) {
